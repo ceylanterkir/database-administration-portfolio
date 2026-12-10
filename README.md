@@ -23,17 +23,25 @@ This portfolio documents my technical learning, internship-related work, and aca
 - Enterprise Resource Planning (ERP)
 - Data Analysis and Reporting
 
+
 ## Projects
 
 | Project | Description |
 |---|---|
-| PostgreSQL High Availability | Study and documentation of a PostgreSQL HA architecture using Patroni, etcd, HAProxy, and Keepalived. |
-| MySQL Percona XtraDB Cluster | Documentation of a three-node MySQL cluster architecture and its high availability concepts. |
-| PostgreSQL Monitoring with PMM | Monitoring dashboards, database metrics, and monitoring concepts explored during my internship. |
-| Database Backup & Recovery | Documentation of backup, restore, and recovery concepts. |
-| Database Audit Logging | Exploration of database activity auditing and audit logging concepts. |
-| Database Email Alerting | Documentation of an email notification workflow for database-related alerts. |
-| Fashion Decision Support System | Academic project exploring social media trends for decision support in the fashion trade sector. |
+| [PostgreSQL High Availability Lab](https://github.com/ceylanterkir/postgresql-high-availability-lab) | PostgreSQL HA architecture with Patroni, etcd, HAProxy and Keepalived. |
+| [MySQL Percona XtraDB Cluster](projects/mysql-percona-xtradb-cluster/) | Three-node MySQL clustering and replication concepts. |
+| [PostgreSQL Monitoring with PMM](projects/postgresql-monitoring-pmm/) | Database metrics, monitoring dashboards and PMM exposure. |
+| [Database Backup & Recovery](projects/database-backup-recovery/) | Backup, restore and recovery concepts. |
+| [Database Audit Logging](projects/database-audit-logging/) | Database activity auditing and security concepts. |
+| [Database Email Alerting](projects/database-email-alerting/) | Email-based database alerting workflow. |
+| [Fashion Decision Support System](projects/fashion-decision-support-system/) | Academic project using social media trend analysis for fashion trade decision support. |
+
+## Experience
+
+- [IMM Database Administration Internship](experience/ibb-database-internship/)
+- [TNC Group IT Internship](experience/tnc-group-it-internship/)
+- [Leadership and Volunteering](experience/leadership-and-volunteering/)
+- [Erasmus+ Youth Exchange](experience/erasmus-youth-exchange/)
 
 ## Internship Experience
 
