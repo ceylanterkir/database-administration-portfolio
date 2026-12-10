@@ -1,53 +1,42 @@
-# Database Administration & Data Portfolio
+# Database Administration Portfolio
 
-Welcome to my technical portfolio.
+I am a Management Information Systems graduate focused on database administration, PostgreSQL, MySQL, high availability, monitoring, backup and recovery, auditing, and Linux-based database infrastructure.
 
-I am a Management Information Systems graduate interested in database administration, SQL, database monitoring, enterprise applications, and data analytics.
+This repository presents my database administration internship exposure at Istanbul Metropolitan Municipality (IMM), the concepts I studied, and the limited assistance work I performed. It does not present internship systems as independent production work.
 
-During my database administration internship at Istanbul Metropolitan Municipality (IMM), I explored database high availability architectures, PostgreSQL, MySQL, Percona XtraDB Cluster, monitoring with Percona Monitoring and Management (PMM), backup and recovery concepts, audit logging, alerting workflows, Linux infrastructure, and technical documentation.
+## Internship
 
-This portfolio documents my technical learning, internship-related work, and academic projects.
+**Database Administration Intern — Istanbul Metropolitan Municipality (IMM)**  
+**Department:** Information Technology Department, Database Administration Division  
+**Duration:** 20 June 2026 – 31 July 2026
 
-## Technical Interests
+The central [internship overview](experience/ibb-database-internship/README.md) separates:
 
-- Database Administration
-- PostgreSQL
-- MySQL
-- SQL
-- Database High Availability
-- Database Monitoring
-- Backup and Recovery
-- Audit Logging
-- Linux
-- Enterprise Resource Planning (ERP)
-- Data Analysis and Reporting
+- architectures and concepts I studied;
+- workflows I observed or explored;
+- practical exposure I had;
+- limited assistance I provided.
 
-## Projects
+## Technical Portfolio
 
-| Project | Description |
-|---|---|
-| [PostgreSQL High Availability Lab](https://github.com/ceylanterkir/postgresql-high-availability-lab) | Three-node PostgreSQL HA architecture with Patroni, etcd, HAProxy and Keepalived. |
-| [MySQL Percona XtraDB Cluster](projects/mysql-percona-xtradb-cluster/) | Three-node MySQL cluster and Galera-based replication concepts. |
-| [Database Monitoring with PMM](projects/postgresql-monitoring-pmm/) | PostgreSQL and MySQL monitoring concepts using Percona Monitoring and Management. |
-| [Database Backup & Recovery](projects/database-backup-recovery/) | Conceptual backup, restore and recovery workflows. |
-| [Database Audit Logging](projects/database-audit-logging/) | Database activity tracking, audit records and log-management concepts. |
-| [Database Email Alerting](projects/database-email-alerting/) | Email-based database alerting and operational-awareness concepts. |
-| [Linux and Database Infrastructure Operations](projects/linux-database-infrastructure/) | Linux, networking and infrastructure concepts related to database environments. |
-| [Technical Documentation and Knowledge Sharing](projects/technical-documentation/) | Technical documentation and knowledge-sharing practices learned during the internship. |
+| Project | Role and focus | Evidence level |
+|---|---|---|
+| [PostgreSQL High Availability Lab](https://github.com/ceylanterkir/postgresql-high-availability-lab) | Three-node PostgreSQL HA concepts using Patroni, etcd, HAProxy and Keepalived. | Internship study and independent conceptual documentation |
+| [MySQL Percona XtraDB Cluster](projects/mysql-percona-xtradb-cluster/) | Three-node PXC architecture, Galera replication, membership and consistency. | Architecture study |
+| [Database Monitoring with PMM](projects/postgresql-monitoring-pmm/) | PMM monitoring for PostgreSQL and MySQL environments, metrics and dashboards. | Practical exposure and limited assistance |
+| [Database Backup and Recovery](projects/database-backup-recovery/) | Backup and restore workflows, validation and recovery planning. | Concept study |
+| [Database Audit Logging](projects/database-audit-logging/) | Database activity traceability, audit records and log security. | Concept study |
+| [Database Email Alerting](projects/database-email-alerting/) | Monitoring-to-email notification workflow and operational awareness. | Observed/practical exposure |
+| [Linux and Database Infrastructure](projects/linux-database-infrastructure/) | Linux, CentOS / Red Hat concepts, static IP, VIP and HA components. | Architecture and infrastructure study |
+| [Technical Documentation](projects/technical-documentation/) | Recording architecture concepts, workflows and knowledge-sharing practices. | Documentation contribution |
 
-## Experience
+## Technical Skills
 
-- [IMM Database Administration Internship](experience/ibb-database-internship/)
-
-## Internship Overview
-
-**Database Administration Internship — Istanbul Metropolitan Municipality (IMM)**
-
-**Department:** Information Technology Department, Database Administration Division
-
-My internship provided exposure to database administration concepts across PostgreSQL and MySQL environments. I studied high availability and replication architectures, explored monitoring and alerting, reviewed backup and recovery concepts, encountered audit logging, and worked with technical documentation and knowledge-sharing activities.
-
-The central [internship overview](experience/ibb-database-internship/README.md) distinguishes study and observation from practical exposure and limited hands-on assistance. It does not imply independent design, deployment, operation, or maintenance of production infrastructure.
+- **Databases:** PostgreSQL, MySQL
+- **Database Administration:** high availability, replication, monitoring, backup and recovery, audit logging
+- **Monitoring:** Percona Monitoring and Management (PMM)
+- **Infrastructure:** Linux, CentOS / Red Hat concepts, HAProxy, Patroni, etcd, Keepalived
+- **Supporting tools:** SQL, Python, Power BI
 
 ## Education
 
@@ -56,19 +45,8 @@ Istanbul Galata University
 Graduated: June 2026  
 GPA: 3.04 / 4.00
 
-## Technical Skills
+## Portfolio Scope
 
-- Databases: PostgreSQL, MySQL
-- Query Language: SQL
-- Database Concepts: High Availability, Replication, Backup & Recovery, Audit Logging
-- Monitoring: Percona Monitoring and Management (PMM)
-- Infrastructure: Linux, HAProxy, Patroni, etcd, Keepalived
-- Data & Analytics: Python, Power BI
+The repository prioritizes accurate professional communication over unsupported claims. It contains educational documentation and internship learning rather than production scripts, credentials, benchmark results or institutional configurations.
 
-## About This Portfolio
-
-The repository contains educational documentation, technical notes, and architecture studies.
-
-Topics in this portfolio describe systems I studied or observed during my internship rather than systems I independently deployed or operated in production.
-
-No confidential institutional information, credentials, audit records, private user information, or production configuration details are included.
+No confidential IMM information, real audit records, private user data or sensitive infrastructure details are included.

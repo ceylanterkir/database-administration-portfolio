@@ -1,66 +1,62 @@
 # MySQL Percona XtraDB Cluster: Three-Node Architecture Study
 
-## 1. Overview
+## Overview
 
-This project documents my study of a three-node MySQL Percona XtraDB Cluster (PXC) architecture during my Database Administration internship at Istanbul Metropolitan Municipality (IMM). The focus is on how a Galera-based cluster coordinates database nodes, replicates changes, and supports availability. This is a conceptual portfolio document, not a deployment guide or claim of production operation.
+This project documents my study of a three-node MySQL Percona XtraDB Cluster (PXC) architecture during my IMM Database Administration internship. The purpose is to explain clustered database concepts clearly and to distinguish architectural study from independent production ownership.
 
-## 2. Objectives
+## Evidence Level
 
-- Understand the purpose of a multi-node database cluster.
-- Describe Galera-based replication at a high level.
+- **Participation:** architecture and replication concept study;
+- **Hands-on claim:** none as independent cluster deployment or production operation;
+- **Portfolio output:** conceptual architecture, technical explanation and learning notes.
+
+## Objectives
+
+- Understand why a clustered database differs from independent MySQL instances.
+- Explain Galera-based synchronous replication at a high level.
 - Relate node membership and consistency to high availability.
-- Distinguish cluster concepts from the specific operational details that are not public in this portfolio.
+- Communicate the subject without undocumented topology or configuration details.
 
-## 3. Technologies and Components
+## Technologies and Components
 
-- **MySQL:** relational database platform.
-- **Percona XtraDB Cluster:** a MySQL-compatible clustered database distribution that integrates Galera-based synchronous replication.
-- **Galera replication concepts:** coordinate writes and consistency across participating nodes.
-- **Three database nodes:** the studied logical cluster shape; no hostnames, addresses, sizing, versions, or deployment settings are published.
+- MySQL
+- Percona XtraDB Cluster
+- Galera-based replication concepts
+- Three-node cluster architecture
+- Node membership and consistency
+- High availability
 
-## 4. Conceptual Architecture
+## Conceptual Architecture
 
 ```mermaid
 flowchart LR
-    A[Application or database client] --> N1[MySQL PXC node 1]
-    A --> N2[MySQL PXC node 2]
-    A --> N3[MySQL PXC node 3]
+    CLIENT[Database client] --> N1[MySQL PXC node 1]
+    CLIENT --> N2[MySQL XtraDB Cluster node 2]
+    CLIENT --> N3[MySQL XtraDB Cluster node 3]
     N1 <-->|Cluster communication and replication| N2
     N2 <-->|Cluster communication and replication| N3
     N3 <-->|Cluster communication and replication| N1
 ```
 
-This diagram communicates the three-node cluster concept only. It does not assert a particular client-routing layer, network topology, quorum configuration, or production setup.
+The diagram is conceptual and omits routing, network addresses, hostnames, versions and configuration.
 
-## 5. Workflow and Technical Concepts
+## Technical Concepts
 
-A clustered database is more than several independent MySQL servers. Participating nodes exchange cluster state and coordinate changes so that membership and consistency can be managed as nodes join, leave, or experience issues. Galera-based replication is designed to provide synchronous replication semantics, with writes subject to cluster-level coordination and consistency checks. This differs conceptually from treating asynchronous copies as interchangeable without regard to their state.
+A PXC cluster coordinates participating nodes rather than treating every MySQL server as an isolated database copy. Galera-based replication provides synchronous replication concepts and cluster consistency checks. Node membership determines which nodes participate in cluster communication and coordinated writes.
 
-High availability depends on the state and membership of the cluster, not simply on the number of machines. Node availability, cluster communication, quorum/primary-component behavior, and the ability to accept or apply changes affect whether service can continue safely. These are concepts studied; this portfolio does not document exact failure handling settings or claim that I executed failover tests.
+High availability requires more than node count alone. Cluster health, communication, membership state and quorum/primary-component behavior affect whether the cluster can safely continue service. No quorum behavior or failover result is claimed without documentation.
 
-## 6. Practical Exposure
+## Practical Exposure
 
-My exposure included studying a three-node MySQL Percona XtraDB Cluster architecture and learning about replication, node membership, consistency, and high availability. This page presents those concepts for portfolio purposes.
+I studied the three-node PXC architecture and discussed or reviewed replication, membership, consistency and availability concepts. I did not independently design, deploy, operate or maintain a production PXC environment.
 
-## 7. My Contributions
+## Key Learnings
 
-- Studied the cluster architecture and its core components.
-- Organized the learning into a public, conceptual technical explanation.
-- Kept the documentation separate from institution-specific configuration or operational records.
+- Replication, consistency and availability are related but distinct concerns.
+- Cluster membership provides operational context that is not available from an isolated node.
+- Shared state and cluster communication must be interpreted together.
+- Architectural diagrams are useful only when their assumptions and scope are stated.
 
-I do not claim independent design, deployment, production operation, or maintenance of the cluster.
+## Scope and Security
 
-## 8. Key Learnings
-
-- A clustered database relies on communication and coordinated state, not just duplicated database processes.
-- Replication and consistency are related but distinct concerns.
-- Membership and the health of the cluster influence availability decisions.
-- High availability designs must account for safe behavior during partial failures.
-
-## 9. Scope and Limitations
-
-This page is based on study, technical exploration, observation, and practical exposure during an internship. It is not a runbook, implementation record, benchmark, or validation report. No versions, node details, topology specifics, test results, or configuration values are asserted.
-
-## 10. Security and Confidentiality
-
-No credentials, institutional network details, production data, private user information, or internal configurations are included. This educational document is not an official publication of IMM.
+This project is not a deployment guide or implementation record. It contains no credentials, scripts, SQL, IP addresses, hostnames, versions, sizes or confidential configuration.
