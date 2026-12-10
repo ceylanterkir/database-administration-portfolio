@@ -1,4 +1,3 @@
-
 # Database Administration & Data Portfolio
 
 Welcome to my technical portfolio.
@@ -34,6 +33,8 @@ This portfolio documents my technical learning, internship-related work, and aca
 | [Database Backup & Recovery](projects/database-backup-recovery/) | Backup, restore and recovery concepts. |
 | [Database Audit Logging](projects/database-audit-logging/) | Database activity auditing and security concepts. |
 | [Database Email Alerting](projects/database-email-alerting/) | Email-based database alerting workflow. |
+| [Linux and Database Infrastructure Operations](projects/linux-database-infrastructure/) | Linux, networking, services and HA components encountered in database environments. |
+| [Technical Documentation and Knowledge Sharing](projects/technical-documentation/) | Documentation practices and organizing technical knowledge. |
 | [Fashion Decision Support System](projects/fashion-decision-support-system/) | Academic project using social media trend analysis for fashion trade decision support. |
 
 ## Experience
@@ -72,3 +73,20 @@ The repository contains educational documentation, technical notes, architecture
 Some topics describe systems I studied or observed during my internship rather than systems I independently deployed or operated in production.
 
 No confidential institutional information, credentials, or production configuration details are included.
+
+## IMM Internship Portfolio Guide
+
+The [IMM Database Administration Internship overview](experience/ibb-database-internship/README.md) is the central guide to the internship topics and distinguishes study and observation from assistance and practical exposure. The technical project pages below expand on individual areas; they are educational documentation, not claims of independent production ownership.
+
+- **PostgreSQL high availability:** documented in the separate [PostgreSQL High Availability Lab](https://github.com/ceylanterkir/postgresql-high-availability-lab). This project is linked, not copied into this repository.
+- **MySQL clustering:** [Percona XtraDB Cluster](projects/mysql-percona-xtradb-cluster/README.md)
+- **Monitoring:** [Percona Monitoring and Management](projects/postgresql-monitoring-pmm/README.md)
+- **Data protection:** [Backup and Recovery](projects/database-backup-recovery/README.md)
+- **Security and traceability:** [Database Audit Logging](projects/database-audit-logging/README.md)
+- **Operational awareness:** [Database Email Alerting](projects/database-email-alerting/README.md)
+- **Platform context:** [Linux and Database Infrastructure Operations](projects/linux-database-infrastructure/README.md)
+- **Knowledge sharing:** [Technical Documentation](projects/technical-documentation/README.md)
+
+---
+
+Internship descriptions are intentionally limited to the experience and exposure known to me. I do not publish internal handbook content, institutional configurations, credentials, audit records, private user information, or other confidential material.
