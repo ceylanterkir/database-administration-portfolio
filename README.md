@@ -8,7 +8,7 @@ This repository presents my database administration internship exposure at Istan
 
 **Database Administration Intern — Istanbul Metropolitan Municipality (IMM)**  
 **Department:** Information Technology Department, Database Administration Division  
-**Duration:** 20 June 2026 – 31 July 2026
+**Duration:** 22 June 2026 – 31 July 2026
 
 The central [internship overview](experience/ibb-database-internship/README.md) separates:
 
